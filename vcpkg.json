@@ -1,12 +1,18 @@
 {
   "name": "baseball-cpp",
   "version-string": "1.0.0",
-  "builtin-baseline": "40a678a192636131f04b3af79ba118d869effade",
+  "builtin-baseline": "e4e116f290dc08017df15ff8e200d7e237597c14",
   "dependencies": [
     "chadwick",
     {
       "name": "gtest",
       "version>=": "1.18.0"
+    }
+  ],
+  "overrides": [
+    {
+      "name": "chadwick",
+      "version": "0.12.0"
     }
   ]
 }
